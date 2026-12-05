@@ -70,8 +70,6 @@ Inmakes Infotech Pvt. Ltd. | Kochi
 
 ## 🎓 Education
 
-## 🎓 Education
-
 **Bachelor of Technology – Computer Science** | *2010 – 2013*  
 Calicut University
 
