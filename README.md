@@ -12,72 +12,57 @@ I'm passionate about learning new technologies and continuously improving my dev
 
 ---
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-**Backend Development**
-- Python
-- Django
-- Node.js
-- REST API Development
-
-**Frontend Development**
-- React.js
-- JavaScript
-- TypeScript
-- HTML5 & CSS3
-- Bootstrap
-- Tailwind CSS
-
-**Database**
-- MySQL
-- SQL
-
-**Tools & Technologies**
-- Git & GitHub
-- VS Code
-- Postman
-- Figma
-
-**Currently Exploring**
-- Next.js
-- AI Integration
-- Modern Full Stack Development
+| Category | Technologies |
+|---|---|
+| **Programming Languages** | Python, JavaScript, TypeScript |
+| **Backend Development** | Django, Node.js, REST APIs |
+| **Frontend Development** | React.js, HTML5, CSS3, Bootstrap, Tailwind CSS |
+| **Database** | MySQL, SQL |
+| **Version Control** | Git, GitHub |
+| **Development Tools** | VS Code, Postman |
+| **Design & Prototyping** | Figma |
+| **Currently Exploring** | Next.js, AI Integration, Modern Full Stack Development |
 
 ---
 
-### 💻 What I Work On
+## 💼 Professional Experience Projects
 
-- Building and maintaining full stack web applications.
-- Developing backend features and REST APIs.
-- Creating responsive and user-friendly interfaces.
-- Integrating payment gateways and third-party services.
-- Implementing e-commerce and subscription-based features.
-- Working with database queries and business logic.
-- Converting UI designs into functional web applications.
+## 💼 Professional Experience Projects
+
+| Project | Type | Technologies | Responsibilities & Key Features |
+|---|---|---|---|
+| **Teloyouth** | E-commerce & MLM Platform | Python, Django, React, JavaScript, HTML, CSS, Bootstrap, SQL, ShipStation API | Developed backend features, customer registration, shopping cart, payment integrations, split payment workflows, loyalty points, order processing, and ShipStation shipping integration. |
+| **Glossily** | Subscription-Based E-commerce Platform | Python, Django, JavaScript, HTML, CSS, SQL | Developed customer registration workflows, Premium and Premium Plus classification, subscription management, discount eligibility, subscription expiry, automatic downgrade, and payment retry mechanisms. |
 
 ---
 
-### 🚀 Currently Learning
+## 🚀 Personal Projects
+
+| Project | Type | Technologies | Key Contributions |
+|---|---|---|---|
+| **Figma to React** | Frontend Development | React.js, TypeScript, Tailwind CSS | Converted Figma designs into responsive React pages, developed reusable components, and implemented responsive UI layouts. |
+| **Figma to Next.js** | Frontend Development | Next.js, React.js, TypeScript, Tailwind CSS | Implemented Figma-based web pages using Next.js, explored routing, component architecture, and responsive layouts. |
+| **LeetCode Solutions** | Problem Solving | Python | Practicing Data Structures and Algorithms, solving coding challenges, and improving problem-solving skills. |
+
+
+---
+
+## 📚 Currently Learning
 
 - Advanced React and Next.js
 - TypeScript
 - Modern frontend architecture
 - AI-powered application development
 - Data Structures and Algorithms
+- Building and integrating AI features into applications
 
 ---
 
-### 📂 Projects
+## 🤝 Let's Connect
 
-I use this space to showcase my learning, experiments, and development projects.
-
-Feel free to explore my repositories and follow my journey as I continue building and learning.
-
----
-
-### 🤝 Let's Connect
-
-- **GitHub:** [Your GitHub Profile](https://github.com/YOUR_USERNAME)
+- **GitHub:** [aplubna92](https://github.com/aplubna92)
 - **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
 - **Email:** YOUR_EMAIL
 
