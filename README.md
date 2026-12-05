@@ -12,20 +12,7 @@ I'm passionate about learning new technologies and continuously improving my dev
 
 ---
 
-## 🛠️ Technical Skills
 
-| Category | Technologies |
-|---|---|
-| **Programming Languages** | Python, JavaScript, TypeScript |
-| **Backend Development** | Django, Node.js, REST APIs |
-| **Frontend Development** | React.js, HTML5, CSS3, Bootstrap, Tailwind CSS |
-| **Database** | MySQL, SQL |
-| **Version Control** | Git, GitHub |
-| **Development Tools** | VS Code, Postman |
-| **Design & Prototyping** | Figma |
-| **Currently Exploring** | Next.js, AI Integration, Modern Full Stack Development |
-
----
 
 ## 💼 Professional Experience Projects
 
@@ -46,6 +33,20 @@ I'm passionate about learning new technologies and continuously improving my dev
 
 
 ---
+## 🛠️ Toolkit
+
+| Category | Technologies |
+|---|---|
+| **Programming Languages** | Python, JavaScript, TypeScript |
+| **Backend Development** | Django, Node.js, REST APIs |
+| **Frontend Development** | React.js, HTML5, CSS3, Bootstrap, Tailwind CSS |
+| **Database** | MySQL, SQL |
+| **Version Control** | Git, GitHub |
+| **Development Tools** | VS Code, Postman |
+| **Design & Prototyping** | Figma |
+| **Currently Exploring** | Next.js, AI Integration, Modern Full Stack Development |
+
+---
 
 ## 📚 Currently Learning
 
@@ -57,6 +58,22 @@ I'm passionate about learning new technologies and continuously improving my dev
 - Building and integrating AI features into applications
 
 ---
+## 💼 Work Experience
+
+**Python Django Developer**  
+Epixel Solutions | Palakkad, Kerala  
+*April 2024 – October 2026*
+
+**Python Developer Intern**  
+Inmakes Infotech Pvt. Ltd. | Kochi  
+*March 2023 – June 2023*
+
+## 🎓 Education
+
+| Qualification | Institution | Year |
+|---|---|---|
+| **Bachelor of Technology – Computer Science** | Calicut University | 2010 – 2013 |
+| **Diploma in Computer Technology** | Board of Technical Education, Kerala | 2010 – 2013 |
 
 ## 🤝 Let's Connect
 
