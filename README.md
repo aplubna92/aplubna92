@@ -29,8 +29,6 @@ I'm passionate about learning new technologies and continuously improving my dev
 
 ## 💼 Professional Experience Projects
 
-## 💼 Professional Experience Projects
-
 | Project | Type | Technologies | Responsibilities & Key Features |
 |---|---|---|---|
 | **Teloyouth** | E-commerce & MLM Platform | Python, Django, React, JavaScript, HTML, CSS, Bootstrap, SQL, ShipStation API | Developed backend features, customer registration, shopping cart, payment integrations, split payment workflows, loyalty points, order processing, and ShipStation shipping integration. |
@@ -63,8 +61,8 @@ I'm passionate about learning new technologies and continuously improving my dev
 ## 🤝 Let's Connect
 
 - **GitHub:** [aplubna92](https://github.com/aplubna92)
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
-- **Email:** YOUR_EMAIL
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/lubnaap5854/)
+- **Email:** ap.lubna@gmail.com
 
 ---
 
