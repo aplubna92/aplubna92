@@ -60,20 +60,20 @@ I'm passionate about learning new technologies and continuously improving my dev
 ---
 ## 💼 Work Experience
 
-- **Python Django Developer**  | *April 2024 – October 2026*
+- **Python Django Developer**  | *April 2024 – October 2026*<br>
   *Epixel Solutions | Palakkad, Kerala*
 
 
-- **Python Developer Intern**  | *March 2023 – June 2023*
+- **Python Developer Intern**  | *March 2023 – June 2023*<br>
   *Inmakes Infotech Pvt. Ltd. | Kochi*
 
 
 ## 🎓 Education
 
-- **Bachelor of Technology – Computer Science** | *2010 – 2013*
+- **Bachelor of Technology – Computer Science** | *2010 – 2013*<br>
   *Calicut University*
 
-- **Diploma in Computer Technology** | *2010 – 2013*
+- **Diploma in Computer Technology** | *2010 – 2013*<br>
   *Board of Technical Education, Kerala*
 
 ## 🤝 Let's Connect
